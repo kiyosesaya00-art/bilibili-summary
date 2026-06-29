@@ -1,0 +1,23 @@
+{
+  "skill_name": "bilibili-summary",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我总结下这个B站视频 https://www.bilibili.com/video/BV1e8411B7w7/",
+      "expected_output": "扫码登录(若未登录)后，通过 aid+cid 前缀校验拿到属于本视频的正确字幕(802条投资科普内容，而非串号的其它视频)，产出 srt/txt/json 并生成结构化 Markdown 总结。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "BV1wJ7L64E3L 这个视频讲了啥",
+      "expected_output": "解析 BV 号，拿到匹配本视频的字幕(MV歌词)，正常总结；若该视频确实无字幕则明确告知用户无法获取字幕，不杜撰内容。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "https://example.com/foo 帮我整理一下",
+      "expected_output": "识别出这不是合法 B 站视频链接(退出码4)，向用户说明无法解析出 BV/av 号，而不是硬编内容。",
+      "files": []
+    }
+  ]
+}
